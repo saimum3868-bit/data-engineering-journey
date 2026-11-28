@@ -1,0 +1,97 @@
+{
+  "company": "ThelaGari",
+  "week_start": "2026-10-12",
+  "week_end": "2026-10-18",
+  "counted_records": 16,
+  "cancelled_records": 2,
+  "grand_total": 8785.0,
+  "top_item": {
+    "item_name": "Miniket Chal 5kg",
+    "orders": 4,
+    "total_amount": 4341.75
+  },
+  "by_item": [
+    {
+      "item_name": "Alu 2kg",
+      "orders": 1,
+      "total_amount": 207.75
+    },
+    {
+      "item_name": "Apel 1kg",
+      "orders": 1,
+      "total_amount": 1105.0
+    },
+    {
+      "item_name": "Broiler Murgi 1kg",
+      "orders": 2,
+      "total_amount": 609.0
+    },
+    {
+      "item_name": "Chaa Pata 400g",
+      "orders": 1,
+      "total_amount": 232.25
+    },
+    {
+      "item_name": "Dim 12pc",
+      "orders": 2,
+      "total_amount": 441.75
+    },
+    {
+      "item_name": "Doodh 1L",
+      "orders": 2,
+      "total_amount": 651.0
+    },
+    {
+      "item_name": "Miniket Chal 5kg",
+      "orders": 4,
+      "total_amount": 4341.75
+    },
+    {
+      "item_name": "Peyaj 1kg",
+      "orders": 1,
+      "total_amount": 146.5
+    },
+    {
+      "item_name": "Soybean Oil 2L",
+      "orders": 2,
+      "total_amount": 1050.0
+    }
+  ],
+  "by_date": [
+    {
+      "order_date": "2026-10-12",
+      "orders": 3,
+      "total_amount": 1614.75
+    },
+    {
+      "order_date": "2026-10-13",
+      "orders": 2,
+      "total_amount": 2232.75
+    },
+    {
+      "order_date": "2026-10-14",
+      "orders": 2,
+      "total_amount": 613.75
+    },
+    {
+      "order_date": "2026-10-15",
+      "orders": 3,
+      "total_amount": 1822.75
+    },
+    {
+      "order_date": "2026-10-16",
+      "orders": 2,
+      "total_amount": 293.75
+    },
+    {
+      "order_date": "2026-10-17",
+      "orders": 2,
+      "total_amount": 1384.0
+    },
+    {
+      "order_date": "2026-10-18",
+      "orders": 2,
+      "total_amount": 823.25
+    }
+  ]
+}
