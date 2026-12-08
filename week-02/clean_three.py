@@ -1,7 +1,7 @@
 
 # Assignment 4: Variable, Type and String
 # Clean three sales records using a loop
-
+# ord100045 ; 2026-10-07 ;  RAHIM  uddin ; Miniket Chal 5kg ; 2 ; ৳ 1,240.50 ; BKASH ; delivered
 raw_records = [
     "  ord100047 ;2026-10-08;  Tanvir Hossain  ; Dim 12pc ;3; ৳ 441.75 ; Cash on Delivery ;DELIVERED",
 
