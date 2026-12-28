@@ -11,6 +11,8 @@ credentials.json
 
 # Large data files
 *.csv
+!week-07/cities.csv
+!week-07/cities_test.csv
 *.log
 *.parquet
 data/
